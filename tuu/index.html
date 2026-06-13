@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>𝗧𝗨𝗨 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 | الموقع الرسمي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Tajawal:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        tuuDark: '#0a0a0c',
+                        tuuGray: '#121216',
+                        tuuLightGray: '#1e1e24',
+                        tuuAccent: '#8b5cf6', 
+                        tuuAccentHover: '#a78bfa',
+                        tuuDanger: '#ef4444',
+                        tuuSuccess: '#22c55e'
+                    },
+                    fontFamily: {
+                        sans: ['Cairo', 'Tajawal', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Custom scrollbar for cyber aesthetic */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #8b5cf6;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a78bfa;
+        }
+        
+        /* Glow animations */
+        .glow-accent {
+            box-shadow: 0 0 15px rgba(139, 92, 246, 0.4);
+        }
+        .glow-hover:hover {
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.6);
+            transition: all 0.3s ease;
+        }
+        
+        /* Backdrop Grid Pattern - Fixed Layering */
+        .bg-grid-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 1;
+            pointer-events: none;
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(139, 92, 246, 0.03) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(139, 92, 246, 0.03) 1px, transparent 1px);
+        }
+        .content-container {
+            position: relative;
+            z-index: 10;
+        }
+    </style>
+</head>
+<body class="bg-tuuDark text-gray-100 font-sans selection:bg-tuuAccent selection:text-white min-h-screen flex flex-col">
+
+    <!-- طبقة الشبكة الخلفية المصلحة -->
+    <div class="bg-grid-overlay"></div>
+
+    <!-- كافه المحتويات داخل حاوية تضمن ظهورها فوق الخلفية -->
+    <div class="content-container flex flex-col min-h-screen">
+        
+        <!-- Navigation -->
+        <nav class="sticky top-0 z-50 bg-tuuDark/90 backdrop-blur-md border-b border-white/10 px-4 py-3">
+            <div class="max-w-7xl mx-auto flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                    <img src="https://cdn.discordapp.com/attachments/1302013041235464247/1515323549718679672/ChatGPT_Image_13_2026_01_40_03_.png?ex=6a2e9687&is=6a2d4507&hm=d2b6382d93ffcd95812aebe85b6362c96a50374bf5b62bde472d5d6f2e960ba5&" alt="TUU Logo" class="w-12 h-12 rounded-lg border border-tuuAccent/50 glow-accent object-cover bg-white/5 p-0.5">
+                    <span class="text-2xl font-extrabold tracking-wider text-transparent bg-clip-text bg-gradient-to-l from-white via-gray-200 to-tuuAccent">
+                        𝗧𝗨𝗨 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆
+                    </span>
+                </div>
+
+                <div class="hidden md:flex items-center gap-6">
+                    <a href="#hero" class="text-gray-300 hover:text-tuuAccent transition font-semibold">الرئيسية</a>
+                    <a href="#rules" class="text-gray-300 hover:text-tuuAccent transition font-semibold">القوانين الشاملة</a>
+                    <a href="#applications" class="text-gray-300 hover:text-tuuAccent transition font-semibold">بوابة التقديمات</a>
+                    <a href="#staff" class="text-gray-300 hover:text-tuuAccent transition font-semibold">طاقم الإدارة</a>
+                    <a href="#streamers" class="text-gray-300 hover:text-tuuAccent transition font-semibold">الستريمرز</a>
+                </div>
+
+                <div>
+                    <a href="https://discord.gg/tuu" target="_blank" class="bg-tuuAccent hover:bg-tuuAccentHover text-white px-5 py-2 rounded-lg text-sm font-bold flex items-center gap-2 glow-hover transition duration-300">
+                        <i class="fa-brands fa-discord text-lg"></i>
+                        <span>دخول السيرفر</span>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-8 space-y-24">
+
+            <!-- Hero Section -->
+            <section id="hero" class="flex flex-col lg:flex-row items-center gap-12 pt-8">
+                <div class="lg:w-1/2 space-y-6 text-right">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 bg-tuuAccent/10 border border-tuuAccent/30 rounded-full text-tuuAccent text-sm font-bold">
+                        <span class="w-2 h-2 rounded-full bg-tuuAccent animate-pulse"></span>
+                        مجتمع الألعاب والستريمرز الأكثر حماساً
+                    </div>
+                    <h1 class="text-5xl lg:text-6xl font-extrabold leading-tight text-white">
+                        أهلاً بك في عالم <br>
+                        <span class="text-transparent bg-clip-text bg-gradient-to-r from-tuuAccent to-purple-400">𝗧𝗨𝗨 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆</span>
+                    </h1>
+                    <p class="text-gray-400 text-lg leading-relaxed">
+                        منصتنا الرسمية تجمع تحت سقفها كل ما يخص مجتمعنا العريق. من هنا يمكنك الإطلاع على القوانين الصارمة، الإنضمام لطاقم الإدارة، التقديم كصانع محتوى أو مود بثوث، ومتابعة نجوم السيرفر أولاً بأول.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4 justify-start">
+                        <a href="#applications" class="bg-tuuAccent hover:bg-tuuAccentHover text-white px-8 py-4 rounded-xl font-bold flex items-center gap-3 transition-all duration-300 glow-hover">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>قدم الآن للإدارة / المودز</span>
+                        </a>
+                        <a href="#rules" class="bg-tuuLightGray hover:bg-gray-800 border border-white/10 text-gray-200 px-8 py-4 rounded-xl font-bold transition-all duration-300">
+                            قوانين السيرفر
+                        </a>
+                    </div>
+                    
+                    <div class="grid grid-cols-3 gap-4 pt-6 border-t border-white/5">
+                        <div class="bg-tuuGray/60 border border-white/5 p-4 rounded-xl text-center">
+                            <div class="text-2xl font-bold text-tuuAccent">+300</div>
+                            <div class="text-xs text-gray-500 mt-1">اعضاء المجتمع</div>
+                        </div>
+                        <div class="bg-tuuGray/60 border border-white/5 p-4 rounded-xl text-center">
+                            <div class="text-2xl font-bold text-tuuAccent">15</div>
+                            <div class="text-xs text-gray-500 mt-1">إداري</div>
+                        </div>
+                        <div class="bg-tuuGray/60 border border-white/5 p-4 rounded-xl text-center">
+                            <div class="text-2xl font-bold text-tuuAccent">15</div>
+                            <div class="text-xs text-gray-500 mt-1">ستريمرز معتمدين</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="lg:w-1/2 flex justify-center">
+                    <div class="relative group">
+                        <div class="absolute -inset-1.5 bg-gradient-to-r from-tuuAccent to-purple-800 rounded-2xl blur opacity-30 group-hover:opacity-60 transition duration-1000 group-hover:duration-200"></div>
+                        <img src="https://cdn.discordapp.com/attachments/1302013041235464247/1515323549718679672/ChatGPT_Image_13_2026_01_40_03_.png?ex=6a2e9687&is=6a2d4507&hm=d2b6382d93ffcd95812aebe85b6362c96a50374bf5b62bde472d5d6f2e960ba5&" alt="Community Concept" class="rounded-2xl max-w-full h-auto object-cover relative z-10 border border-white/10">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Rules Section -->
+            <section id="rules" class="space-y-8">
+                <div class="text-center space-y-3">
+                    <h2 class="text-3xl lg:text-4xl font-extrabold text-white">القوانين والشروط الشاملة</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">احترام القوانين هو سر تماسك وتطور مجتمعنا. يرجى قراءة الشروط جيداً قبل المباشرة بالتقديم.</p>
+                    <div class="w-24 h-1 bg-tuuAccent mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                    <div class="bg-tuuGray/80 border border-white/5 p-6 rounded-2xl flex flex-col justify-between hover:border-tuuAccent/30 transition-all duration-300">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 bg-tuuAccent/10 text-tuuAccent flex items-center justify-center rounded-xl text-2xl">
+                                <i class="fa-solid fa-scale-balanced"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">القوانين العامة للسيرفر</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed">البنود الأساسية التي تضمن بيئة لعب وتفاعل آمنة ومحترمة للجميع داخل مجتمعنا.</p>
+                            <ul class="space-y-3 text-sm text-gray-300 pt-2">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-triangle-exclamation text-tuuAccent mt-1"></i>
+                                    <span>الاحترام المتبادل بين جميع الأعضاء وتجنب السب والقذف كلياً.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-triangle-exclamation text-tuuAccent mt-1"></i>
+                                    <span>يمنع منعاً باتاً نشر الروابط الخارجية أو الدعاية لسيرفرات أخرى.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-triangle-exclamation text-tuuAccent mt-1"></i>
+                                    <span>تجنب إثارة الفتن أو تسييس الشات أو استغلال الثغرات البرمجية.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-tuuGray/80 border border-white/5 p-6 rounded-2xl flex flex-col justify-between hover:border-tuuAccent/30 transition-all duration-300">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 bg-tuuAccent/10 text-tuuAccent flex items-center justify-center rounded-xl text-2xl">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">شروط تقديم الإدارة</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed">المعايير المعتمدة لاختيار حماة المجتمع والمشرفين على تنظيم السيرفر.</p>
+                            <ul class="space-y-3 text-sm text-gray-300 pt-2">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-tuuSuccess mt-1"></i>
+                                    <span>يجب ألا يقل عمر المتقدم عن 18 سنة ميلادية كاملة.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-tuuSuccess mt-1"></i>
+                                    <span>وجود حساب ديسكورد موثق وخالٍ من العقوبات والمخالفات السابقة.</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-tuuSuccess mt-1"></i>
+                                    <span>القدرة على التواجد اليومي وحضور اجتماعات الطاقم الدوري.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="bg-tuuGray/80 border border-white/5 p-6 rounded-2xl flex flex-col justify-between hover:border-tuuAccent/30 transition-all duration-300">
+                        <div class="space-y-4">
+                            <div class="w-12 h-12 bg-tuuAccent/10 text-tuuAccent flex items-center justify-center rounded-xl text-2xl">
+                                <i class="fa-solid fa-video"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-white">شروط تقديم مود بثوث</h3>
+                            <p class="text-gray-400 text-sm leading-relaxed">الشروط المطلوبة لمساعدة ودعم صناع محتوى المجتمع في تنظيم بثوتهم وحمايتها.</p>
+                            <ul class="space-y-3 text-sm text-gray-300 pt-2">
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-tuuSuccess mt-1"></i>
+                                    <span>المرونة ومعرفة تامة بقوانين المنصات (Twitch, YouTube, TikTok).</span>
+                                </li>
+                                <li class="flex items-start gap-2">
+                                    <i class="fa-solid fa-circle-check text-tuuSuccess mt-1"></i>
+                                    <span>سرعة البديهة والتعامل الفوري مع الروابط والمحتويات غير اللائقة بالشات.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Applications Section -->
+            <section id="applications" class="space-y-8">
+                <div class="text-center space-y-3">
+                    <h2 class="text-3xl lg:text-4xl font-extrabold text-white">بوابة التقديمات الذكية</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">اختر المجال الذي ترغب في المساهمة به واملأ نموذج التقديم بكل شفافية ومصداقية.</p>
+                    <div class="w-24 h-1 bg-tuuAccent mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <div class="bg-tuuGray/80 border border-white/5 rounded-2xl p-8 text-center space-y-6 hover:border-tuuAccent transition-all duration-300 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="w-16 h-16 bg-tuuAccent/10 text-tuuAccent flex items-center justify-center rounded-2xl text-3xl mx-auto">
+                                <i class="fa-solid fa-user-shield"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">التقديم على طاقم الإدارة</h3>
+                            <p class="text-gray-400 text-sm">كن فرداً من صناع القرار ومنظمي شؤون ديسكورد وسيرفر اللعبة الرئيسي.</p>
+                        </div>
+                        <button onclick="openApplyModal('admin')" class="w-full bg-tuuAccent hover:bg-tuuAccentHover text-white py-3 rounded-xl font-bold transition duration-300 glow-hover">
+                            افتح نموذج التقديم
+                        </button>
+                    </div>
+
+                    <div class="bg-tuuGray/80 border border-white/5 rounded-2xl p-8 text-center space-y-6 hover:border-tuuAccent transition-all duration-300 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="w-16 h-16 bg-tuuAccent/10 text-tuuAccent flex items-center justify-center rounded-2xl text-3xl mx-auto">
+                                <i class="fa-solid fa-headset"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">التقديم كمشرف (Mod) بثوث</h3>
+                            <p class="text-gray-400 text-sm">ساهم في مساعدة الستريمرز المعتمدين في إدارة الشات وضمان جودة بث ممتازة.</p>
+                        </div>
+                        <button onclick="openApplyModal('mod')" class="w-full bg-tuuAccent hover:bg-tuuAccentHover text-white py-3 rounded-xl font-bold transition duration-300 glow-hover">
+                            افتح نموذج التقديم
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Staff Section -->
+            <section id="staff" class="space-y-8">
+                <div class="text-center space-y-3">
+                    <h2 class="text-3xl lg:text-4xl font-extrabold text-white">طاقم المسؤولين</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">القيادة العليا والمشرفون المباشرون على تشغيل وتطوير السيرفر.</p>
+                    <div class="w-24 h-1 bg-tuuAccent mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-tuuGray border border-white/5 rounded-2xl p-6 text-center space-y-4 hover:border-tuuAccent/20 transition duration-300 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="relative w-24 h-24 mx-auto bg-tuuAccent/10 text-tuuAccent border border-tuuAccent/30 rounded-full flex items-center justify-center text-4xl shadow-[0_0_15px_rgba(139,92,246,0.2)]">
+                                <i class="fa-solid fa-crown"></i>
+                                <span class="absolute -bottom-1 bg-tuuAccent text-white text-[10px] px-2 py-0.5 rounded-full font-bold">OWNER</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Dreker | حازم</h3>
+                                <p class="text-xs text-tuuAccent font-semibold tracking-wider mt-1">𝗦𝗲𝗿𝘃𝗲𝗿 𝗢𝘄𝗻𝗲𝗿</p>
+                            </div>
+                            <p class="text-gray-400 text-sm">مسؤول السيرفر</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-tuuGray border border-white/5 rounded-2xl p-6 text-center space-y-4 hover:border-tuuAccent/20 transition duration-300 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="relative w-24 h-24 mx-auto bg-purple-500/10 text-purple-400 border border-purple-500/30 rounded-full flex items-center justify-center text-4xl">
+                                <i class="fa-solid fa-user-gear"></i>
+                                <span class="absolute -bottom-1 bg-purple-500 text-white text-[10px] px-2 py-0.5 rounded-full font-bold">CO-OWNER</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Mr_D7o | ابو داحم</h3>
+                                <p class="text-xs text-purple-400 font-semibold tracking-wider mt-1">𝗦𝗲𝗿𝘃𝗲𝗿 𝗢𝘄𝗻𝗲𝗿</p>
+                            </div>
+                            <p class="text-gray-400 text-sm">مسؤول السيرفر</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-tuuGray border border-white/5 rounded-2xl p-6 text-center space-y-4 hover:border-tuuAccent/20 transition duration-300 flex flex-col justify-between">
+                        <div class="space-y-4">
+                            <div class="relative w-24 h-24 mx-auto bg-blue-500/10 text-blue-400 border border-blue-500/30 rounded-full flex items-center justify-center text-4xl">
+                                <i class="fa-solid fa-shield-halved"></i>
+                                <span class="absolute -bottom-1 bg-blue-500 text-white text-[10px] px-2 py-0.5 rounded-full font-bold">HEAD MOD</span>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold text-white">Romeks | ابو خالد</h3>
+                                <p class="text-xs text-blue-400 font-semibold tracking-wider mt-1">𝗦𝗲𝗿𝘃𝗲𝗿 𝗢𝘄𝗻𝗲𝗿</p>
+                            </div>
+                            <p class="text-gray-400 text-sm">مسؤول السيرفر</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Streamers Section -->
+            <section id="streamers" class="space-y-8">
+                <div class="text-center space-y-3">
+                    <h2 class="text-3xl lg:text-4xl font-extrabold text-white">الستريمرز وصناع المحتوى</h2>
+                    <p class="text-gray-400 max-w-2xl mx-auto">ندعم مواهب مجتمعنا! تابع قنوات الستريمرز المعتمدين للحصول على متعة غير محدودة وهدايا مستمرة.</p>
+                    <div class="w-24 h-1 bg-tuuAccent mx-auto rounded-full"></div>
+                </div>
+
+<!-- بطاقة Kick المعدلة -->
+<div class="bg-tuuGray/60 border border-white/5 rounded-2xl p-6 space-y-4 hover:border-green-500/30 transition duration-300">
+    <div class="flex items-center justify-between">
+        <div class="flex items-center gap-3">
+            <!-- تم تغيير الخلفية إلى الأخضر bg-green-600 -->
+            <div class="w-12 h-12 bg-green-600 rounded-full flex items-center justify-center text-xl font-bold text-white">
+                <!-- تم تغيير الأيقونة إلى gamepad كبديل احترافي -->
+                <i class="fa-solid fa-gamepad"></i>
+            </div>
+            <div>
+                <h4 class="font-bold text-white">TUU_Gaming</h4>
+                <!-- تم تغيير لون النص الفرعي ليناسب كيك text-green-400 -->
+                <p class="text-xs text-green-400">منصة KICK</p>
+            </div>
+        </div>
+        <span class="bg-red-600 text-white text-xs px-2 py-1 rounded-full font-bold animate-pulse">مباشر الآن</span>
+    </div>
+    <p class="text-sm text-gray-400 leading-relaxed">بث يومي لألعاب الرعب والـ Roleplay الممتعة مع فعاليات السيرفر.</p>
+    <!-- تم تغيير أزرار الخلفية إلى الأخضر bg-green-600 -->
+    <a href="https://kick.com/romeks1" target="_blank" class="block text-center bg-green-600 hover:bg-green-500 text-white py-2.5 rounded-xl text-sm font-bold transition">
+        مشاهدة البث الآن
+    </a>
+</div>
+
+                    <div class="bg-tuuGray/60 border border-white/5 rounded-2xl p-6 space-y-4 hover:border-tuuAccent/30 transition duration-300">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-red-600 rounded-full flex items-center justify-center text-xl font-bold text-white">
+                                    <i class="fa-brands fa-youtube"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">ROMEKS</h4>
+                                    <p class="text-xs text-red-500">منصة YouTube</p>
+                                </div>
+                            </div>
+                            <span class="bg-red-600 text-white text-xs px-2 py-1 rounded-full font-bold animate-pulse">متصل</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">فيديوهات القناه والمقاطع المميزة الحصرية.</p>
+                        <a href="https://www.youtube.com/@ROMEKS1" target="_blank" class="block text-center bg-red-600 hover:bg-red-500 text-white py-2.5 rounded-xl text-sm font-bold transition">
+                            زيارة القناة
+                        </a>
+                    </div>
+
+                    <div class="bg-tuuGray/60 border border-white/5 rounded-2xl p-6 space-y-4 hover:border-tuuAccent/30 transition duration-300">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 bg-black border border-white/10 rounded-full flex items-center justify-center text-xl font-bold text-white">
+                                    <i class="fa-brands fa-tiktok"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white">TUU_Clips</h4>
+                                    <p class="text-xs text-gray-400">منصة TikTok</p>
+                                </div>
+                            </div>
+                            <span class="bg-red-600 text-white text-xs px-2 py-1 rounded-full font-bold animate-pulse">مباشر الآن</span>
+                        </div>
+                        <p class="text-sm text-gray-400 leading-relaxed">لقطات مضحكة ولقطات أسطورية حية تم التقاطها مباشرة من السيرفر.</p>
+                        <a href="https://www.tiktok.com/@romeks7" target="_blank" class="block text-center bg-gray-900 hover:bg-gray-800 text-white py-2.5 rounded-xl text-sm font-bold border border-white/10 transition">
+                            متابعة المقاطع
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="bg-tuuGray border-t border-white/5 py-12 mt-24">
+            <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="space-y-4 text-right">
+                    <div class="flex items-center gap-3">
+                        <img src="https://cdn.discordapp.com/attachments/1302013041235464247/1515323549718679672/ChatGPT_Image_13_2026_01_40_03_.png?ex=6a2e9687&is=6a2d4507&hm=d2b6382d93ffcd95812aebe85b6362c96a50374bf5b62bde472d5d6f2e960ba5&" alt="TUU Logo" class="w-10 h-10 rounded-lg object-cover bg-white/5 p-0.5">
+                        <span class="text-xl font-bold text-white">𝗧𝗨𝗨 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆</span>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        الموقع الرسمي المتكامل لإدارة التقديمات، متابعة الستريمرز ومعرفة رتب وطاقم السيرفر.
+                    </p>
+                </div>
+                
+                <div class="space-y-4 text-right">
+                    <h4 class="text-lg font-bold text-white">روابط هامة</h4>
+                    <div class="flex flex-col gap-2 text-sm text-gray-400">
+                        <a href="#hero" class="hover:text-tuuAccent transition">الرئيسية</a>
+                        <a href="#rules" class="hover:text-tuuAccent transition">القوانين</a>
+                        <a href="#applications" class="hover:text-tuuAccent transition">التقديمات والطلبات</a>
+                    </div>
+                </div>
+
+                <div class="space-y-4 text-right">
+                    <h4 class="text-lg font-bold text-white">انضم إلينا</h4>
+                    <div class="flex gap-4">
+                        <a href="https://discord.gg/tuu" target="_blank" class="w-10 h-10 bg-tuuLightGray hover:bg-tuuAccent text-gray-300 hover:text-white rounded-lg flex items-center justify-center transition text-lg"><i class="fa-brands fa-discord"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="max-w-7xl mx-auto px-4 mt-8 pt-8 border-t border-white/5 text-center text-sm text-gray-500">
+                جميع الحقوق محفوظة لمجتمع 𝗧𝗨𝗨 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 © 2026.
+            </div>
+        </footer>
+    </div>
+
+    <!-- Application Modal -->
+    <div id="applyModal" class="fixed inset-0 z-50 hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-tuuGray border border-white/10 w-full max-w-xl rounded-2xl shadow-2xl p-6 lg:p-8 space-y-6 text-right relative max-h-[90vh] overflow-y-auto">
+            <button onclick="closeApplyModal()" class="absolute top-4 left-4 text-gray-400 hover:text-white text-xl cursor-pointer">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            
+            <div class="space-y-2">
+                <h3 id="modalTitle" class="text-2xl font-bold text-white">عنوان التقديم</h3>
+                <p id="modalDesc" class="text-gray-400 text-sm">وصف بسيط وشروط التقديم المحددة.</p>
+            </div>
+
+            <form id="applyForm" onsubmit="handleApplySubmit(event)" class="space-y-4">
+                <input type="hidden" id="applyType" name="applyType" value="">
+                
+                <div>
+                    <label class="block text-sm font-semibold text-gray-300 mb-2">اسم المستخدم في الديسكورد (Discord Username)</label>
+                    <input type="text" id="discordUser" required placeholder="مثال: tuu_community" class="w-full bg-tuuDark border border-white/10 focus:border-tuuAccent rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-tuuAccent">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-300 mb-2">الاسم بالكامل (أو الشهرة)</label>
+                        <input type="text" id="applicantName" required placeholder="الاسم" class="w-full bg-tuuDark border border-white/10 focus:border-tuuAccent rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-tuuAccent">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-gray-300 mb-2">العمر الحالي</label>
+                        <input type="number" id="applicantAge" required min="12" max="60" placeholder="العمر" class="w-full bg-tuuDark border border-white/10 focus:border-tuuAccent rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-tuuAccent">
+                    </div>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-300 mb-2">المنصات المتواجد بها (Kick / TikTok / YouTube)</label>
+                    <input type="text" id="applicantPlatform" placeholder="أدخل أسماء المنصات أو روابطها إن وجدت" class="w-full bg-tuuDark border border-white/10 focus:border-tuuAccent rounded-xl px-4 py-3 text-sm text-white focus:outline-none focus:ring-1 focus:ring-tuuAccent">
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-300 mb-2">هل لديك خبرة سابقة في هذا المجال؟ تفضل بذكر التفاصيل:</label>
+                    <textarea id="applicantExperience" rows="3" required placeholder="اكتب خبرتك السابقة ومجتمعاتك السابقة..." class="w-full bg-tuuDark border border-white/10 focus:border-tuuAccent rounded-xl p-4 text-sm text-white focus:outline-none focus:ring-1 focus:ring-tuuAccent resize-none"></textarea>
+                </div>
+
+                <div>
+                    <label class="block text-sm font-semibold text-gray-300 mb-2">لماذا تعتقد أننا يجب أن نقبلك ضمن طاقمنا؟</label>
+                    <textarea id="applicantReason" rows="3" required placeholder="أخبرنا بالقيم المضافة التي ستقدمها..." class="w-full bg-tuuDark border border-white/10 focus:border-tuuAccent rounded-xl p-4 text-sm text-white focus:outline-none focus:ring-1 focus:ring-tuuAccent resize-none"></textarea>
+                </div>
+
+                <button type="submit" class="w-full bg-tuuAccent hover:bg-tuuAccentHover text-white py-3.5 rounded-xl font-bold transition duration-300 glow-hover">
+                    إرسال التقديم الآن
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Scripts for Functionality -->
+    <script>
+        const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1515328970873376853/rvIABjiDnf8Tz4Bkib_BjK4P9Sm5PqFFKMgE3w270PILrpZfgVFubSYYML8MekmdpkLA";
+
+        function openApplyModal(type) {
+            const modal = document.getElementById('applyModal');
+            const title = document.getElementById('modalTitle');
+            const desc = document.getElementById('modalDesc');
+            const typeInput = document.getElementById('applyType');
+            
+            typeInput.value = type;
+            
+            if (type === 'admin') {
+                title.innerText = 'التقديم على طاقم الإدارة';
+                desc.innerText = 'يرجى مراجعة الشروط (العمر فوق 18 سنة، الالتزام، الخبرة التنظيمية).';
+            } else if (type === 'mod') {
+                title.innerText = 'التقديم كمشرف (Mod) بثوث';
+                desc.innerText = 'مساعدة صناع المحتوى في إدارة منصاتهم وحماية الدردشة الخاصة بالبث المباشر.';
+            }
+            
+            modal.classList.remove('hidden');
+        }
+
+        function closeApplyModal() {
+            document.getElementById('applyModal').classList.add('hidden');
+            document.getElementById('applyForm').reset();
+        }
+
+        function handleApplySubmit(event) {
+            event.preventDefault();
+
+            const type = document.getElementById('applyType').value;
+            const discordUser = document.getElementById('discordUser').value;
+            const name = document.getElementById('applicantName').value;
+            const age = document.getElementById('applicantAge').value;
+            const platform = document.getElementById('applicantPlatform').value || 'لا يوجد';
+            const experience = document.getElementById('applicantExperience').value;
+            const reason = document.getElementById('applicantReason').value;
+
+            const typeLabel = type === 'admin' ? "👑 تقديم إدارة" : "🎧 تقديم مود بثوث";
+            const embedColor = type === 'admin' ? 9133294 : 3447003;
+
+            const discordMessage = {
+                embeds: [{
+                    title: `📋 طلب انضمام جديد: ${typeLabel}`,
+                    color: embedColor,
+                    fields: [
+                        { name: "🆔 اسم الديسكورد", value: `\`${discordUser}\``, inline: true },
+                        { name: "👤 الاسم / الشهرة", value: name, inline: true },
+                        { name: "🎂 العمر الحالي", value: `${age} سنة`, inline: true },
+                        { name: "🌐 المنصات والمواقع", value: platform, inline: false },
+                        { name: "📊 الخبرات السابقة", value: experience, inline: false },
+                        { name: "💡 سبب اختيار المتقدم", value: reason, inline: false }
+                    ],
+                    footer: {
+                        text: "𝗧𝗨𝗨 𝗖𝗼𝗺𝗺𝘂𝗻𝗶𝘁𝘆 | نظام التقديمات التلقائي"
+                    },
+                    timestamp: new Date()
+                }]
+            };
+
+            fetch(DISCORD_WEBHOOK_URL, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(discordMessage)
+            })
+            .then(response => {
+                if(response.ok) {
+                    alert('🎉 تم إرسال طلب التقديم الخاص بك بنجاح إلى الإدارة!');
+                    closeApplyModal();
+                } else {
+                    alert('❌ حدث خطأ أثناء الإرسال، يرجى التحقق من الاتصال بالشبكة وإعادة المحاولة.');
+                }
+            })
+            .catch(error => {
+                console.error('Error sending to Discord:', error);
+                alert('❌ فشل الاتصال بالسيرفر لإرسال الطلب.');
+            });
+        }
+    </script>
+</body>
+</html>
